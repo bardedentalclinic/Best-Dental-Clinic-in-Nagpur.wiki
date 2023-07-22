@@ -1,0 +1,2 @@
+Barde Dental Clinic provides All types of routine & advanced dental treatment in nagpur. We have specialists doctors for Scaling and Gum Treatment in Nagpur.
+For more information, Visit: [http://bardedentalclinic.com/](http://bardedentalclinic.com/service-details.php?id=3)
